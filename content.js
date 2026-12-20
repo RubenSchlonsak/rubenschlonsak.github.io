@@ -405,6 +405,16 @@ const papers = [
 
 const teaching = [
   {
+    term: "WS 26/27",
+    semester: "Winter Semester 2026/2027",
+    courses: [
+      {
+        name: "Computer Networks",
+        kind: "Lab"
+      }
+    ]
+  },
+  {
     term: "SS 26",
     semester: "Summer Semester 2026",
     courses: [
@@ -455,6 +465,14 @@ const teaching = [
 ];
 
 const service = [
+  {
+    term: "CHI 2027",
+    role: "Subreviewer"
+  },
+  {
+    term: "UIST 2026",
+    role: "Subreviewer"
+  },
   {
     term: "iWOAR 2026",
     role: "Proceedings Chair"
